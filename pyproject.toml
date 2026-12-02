@@ -79,7 +79,24 @@ project-includes = ["**/*"]
 project-excludes = ["**/node_modules", "**/__pycache__", "**/*venv/**/*"]
 
 [tool.ty.rules]
-unused-ignore-comment = "error"
+# ty "strict mode" based on https://docs.astral.sh/ty/coming-from-mypy-or-pyright/#recommended-configuration
+blanket-ignore-comment = "error"
+dynamic-function-decorator-return = "error"
+missing-type-argument = "error"
+possibly-unresolved-reference = "warn"
+unsound-assignment = "error"
+unsound-return = "error"
+unsound-yield = "error"
+unsupported-dynamic-base = "warn"
+
+division-by-zero = "warn"
+possibly-missing-attribute = "warn"
+possibly-missing-import = "warn"
+redundant-condition-strict = "warn"
+
+[tool.ty.analysis]
+strict-equality-semantics = true
+strict-generic-narrowing = true
 
 [tool.ruff]
 line-length = 120
