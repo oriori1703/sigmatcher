@@ -38,7 +38,7 @@ typing = ["types-PyYAML>=6.0.1,<7"]
 all = ["sigmatcher[typing]"]
 
 [dependency-groups]
-dev = ["ruff", "mypy", "pytest>=8.0.0", "pytest-cov>=5.0.0"]
+dev = ["ruff", "ty", "pytest>=8.0.0", "pytest-cov>=5.0.0"]
 
 [project.urls]
 Documentation = "https://github.com/oriori1703/sigmatcher#readme"
