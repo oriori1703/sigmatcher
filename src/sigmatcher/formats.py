@@ -276,7 +276,8 @@ class JadxParser(Parser):
                 jadx_to_sigma_classes[rename.node_ref.decl_class] = matched_class
             elif rename.node_ref.ref_type == "FIELD":
                 jadx_to_sigma_field.append(self._parse_field(rename))
-            elif rename.node_ref.ref_type == "METHOD":
+            else:
+                assert rename.node_ref.ref_type == "METHOD"
                 jadx_to_sigma_method.append(self._parse_method(rename))
 
         self._parse_fields(result, jadx_to_sigma_classes, jadx_to_sigma_field)
