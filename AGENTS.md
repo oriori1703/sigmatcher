@@ -36,7 +36,7 @@ uv run ruff check ./src
 uv run ruff format --check --diff ./src
 
 # Types
-uv run mypy .
+uv run --with mypy mypy .
 uv run --with ty ty check --output-format github
 uv run --with pyrefly pyrefly check
 uv run --with basedpyright basedpyright
@@ -91,7 +91,7 @@ uv run pytest tests/unit/test_analysis.py::test_resolve_macro_reads_result_new_o
 
 ```bash
 uv run ruff check ./src
-uv run mypy .
+uv run --with mypy mypy .
 uv run pytest
 ```
 

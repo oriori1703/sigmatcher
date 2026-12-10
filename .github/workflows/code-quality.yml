@@ -36,7 +36,7 @@ jobs:
         run: uv sync --locked --all-extras --dev
 
       - name: Run mypy
-        run: uv run mypy .
+        run: uv run --with mypy mypy .
 
   ty:
     runs-on: ubuntu-latest
